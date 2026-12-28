@@ -1,6 +1,6 @@
 # ui-taste-skill
 
-<img src="https://img.shields.io/badge/%E7%89%88%E6%9C%AC-0.3.3-blue" alt="版本 0.3.3" height="22"> <img src="https://img.shields.io/badge/license-MIT-green" alt="MIT 许可" height="22"> <img src="https://img.shields.io/badge/%E6%8C%87%E4%BB%A4%E8%AF%AD%E8%A8%80-%E4%B8%AD%E6%96%87-yellow" alt="指令与正文目前只有中文" height="22">
+<img src="https://img.shields.io/badge/%E7%89%88%E6%9C%AC-0.3.3-blue" alt="版本 0.3.3" height="22"> <a href="LICENSE"><img src="https://img.shields.io/badge/License-MITNC--1.1-red" alt="MITNC-1.1 许可" height="22"></a> <img src="https://img.shields.io/badge/%E6%8C%87%E4%BB%A4%E8%AF%AD%E8%A8%80-%E4%B8%AD%E6%96%87-yellow" alt="指令与正文目前只有中文" height="22">
 
 让 AI 编程助手把一屏当成一件完整作品：先想清产品品类与界面给谁、他要判断什么，用一套统一的间距/字号/文案底子把整屏做连贯，再精修。管保底（不残、不丑、内容真实、节奏统一），靠范例与并排对照提高上限的概率，不承诺保证产出好 UI。
 
@@ -103,5 +103,5 @@ npx skills remove DreamOfXM/ui-taste-skill -g
 
 ## 参考
 
-- [SOURCE.md](SOURCE.md) — 借鉴边界；[LICENSE](LICENSE) — MIT。
+- [SOURCE.md](SOURCE.md) — 借鉴边界；[LICENSE](LICENSE) — MITNC-1.1。
 - `example/` — 早期实跑存档（旧流程：方向门 / 账本 / 十一问），截图只作历史对照，不要照那份流程做。
